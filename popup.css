@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { width: 380px; margin: 0; padding: 12px; font: 13px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #14151c; color: #e9eaf0; }
+header { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; }
+header img { width: 28px; height: 28px; }
+.title { font-weight: 700; font-size: 14px; }
+.host { color: #9aa0b4; font-size: 12px; word-break: break-all; }
+.tabs { display: flex; gap: 4px; margin-bottom: 10px; border-bottom: 1px solid #2c2f3d; }
+.tab { background: none; border: none; color: #9aa0b4; padding: 6px 10px; cursor: pointer; font: inherit; font-weight: 600; border-bottom: 2px solid transparent; }
+.tab.active { color: #fff; border-bottom-color: #ff3b6b; }
+.actions { display: flex; gap: 8px; margin: 6px 0 8px; }
+button { font: inherit; font-weight: 600; font-size: 12px; padding: 7px 10px; border-radius: 7px; border: 1px solid #343849; background: #23252f; color: #e9eaf0; cursor: pointer; }
+button:hover { background: #2f3240; }
+button.primary { background: #ff3b6b; border-color: #ff3b6b; color: #fff; flex: 1; }
+button.primary:hover { background: #ff5c84; }
+button.link { background: none; border: none; color: #ff8aa6; padding: 2px 4px; }
+button.small { padding: 3px 8px; font-size: 11px; }
+button:disabled { opacity: .45; cursor: default; }
+.hint { color: #9aa0b4; font-size: 11px; margin-bottom: 8px; }
+kbd { font: 10px ui-monospace, Consolas, monospace; background: #23252f; border: 1px solid #343849; border-radius: 4px; padding: 0 4px; }
+.toggle { display: flex; gap: 8px; align-items: center; font-size: 12px; margin: 4px 0; cursor: pointer; }
+.listhead { display: flex; justify-content: space-between; align-items: center; margin: 12px 0 4px; font-weight: 600; }
+ul { list-style: none; margin: 0; padding: 0; max-height: 290px; overflow: auto; }
+li { background: #1c1e27; border: 1px solid #2a2d3a; border-radius: 8px; padding: 8px; margin-bottom: 6px; }
+li .label { font-weight: 600; word-break: break-word; }
+li .sel { font: 11px ui-monospace, Consolas, monospace; color: #a9b4ff; word-break: break-all; margin: 3px 0; }
+li .meta { color: #8a90a4; font-size: 11px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+li .btns { display: flex; gap: 4px; flex-shrink: 0; }
+.site-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.empty { color: #8a90a4; font-size: 12px; padding: 8px 0; }
+.msg { color: #ffcf7a; font-size: 12px; min-height: 16px; margin-top: 4px; }
+.nomatch { color: #ffcf7a; }
